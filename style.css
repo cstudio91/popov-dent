@@ -133,4 +133,33 @@ h1{font-size:min(7.4vw,13.4vh)}.hero-b{margin-top:.7rem;gap:1.2rem}.hero-b p{fon
 .where h2{top:4.3rem;font-size:1.6rem}.sym button{font-size:1rem;min-height:2.35rem;padding:0}.det{width:17.5rem}.d1{font-size:1rem}.say{margin:.6rem 0 .7rem;font-size:.95rem}.say b{font-size:.9rem}
 .find h2{top:4.2rem;font-size:1.75rem;line-height:.95}.find-b{bottom:2.6rem;gap:.55rem;max-width:25rem}.tel{gap:.2rem}.tel a{font-size:2rem}.tel .t2{font-size:1.05rem}address{gap:.25rem;font-size:.95rem}footer{bottom:.7rem;font-size:.75rem}
 }
+.js .det h3{display:none}
+/* без скрипта или без 3D: обычная страница, ничего не закреплено и не спрятано */
+html:not(.js) :is(#gl,.words,.lead,.glow){display:none}
+html:not(.js) .act{height:auto}
+html:not(.js) .stage{position:relative;height:auto;overflow:visible;padding:clamp(4rem,9vw,8rem) var(--g)}
+html:not(.js) :is(.hero,.after,.where h2,.sym,.det,.step,.find h2,.find-b,footer){position:static;opacity:1;width:auto;transform:none}
+html:not(.js) .top{position:absolute}
+html:not(.js) :is(.where,.act1){background:var(--sea)}
+html:not(.js) .act1 .stage{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:var(--g);background:url(img/stone.webp) no-repeat right 7% center/auto 78%}
+html:not(.js) .after{display:none}
+html:not(.js) .where .stage{background:url(img/tooth.webp) no-repeat right 6% top 4rem/auto min(34rem,60vw)}
+html:not(.js) .sym{display:none}
+html:not(.js) .det{display:grid;gap:2rem;max-width:34rem;margin-top:2.5rem}
+html:not(.js) .det article{grid-area:auto;opacity:1;visibility:visible;transform:none}
+html:not(.js) .det h3{font-size:1.6rem;margin-bottom:.6rem}
+html:not(.js) .det .say{margin:.6rem 0 0}
+html:not(.js) .case,html:not(.js) .flow{background:#f3f7f5}
+html:not(.js) .case .stage{display:grid;gap:2rem;min-height:40rem;align-content:center;padding-right:44vw;background:url(img/implant.webp) no-repeat right 12% center/auto 30rem}
+html:not(.js) .find .stage{padding-bottom:7rem;background:url(img/stone.webp) no-repeat right 7% center/auto 74%}
+html:not(.js) .find-b{margin-top:2.5rem}html:not(.js) footer{margin-top:3rem}
+html:not(.js) .bar{transform:none}
+@media (max-width:860px){
+html:not(.js) .act1 .stage{background-position:center 4.6rem;background-size:auto 40svh}
+html:not(.js) .where .stage{padding-top:4rem;background-position:center 9rem;background-size:auto 16rem}
+html:not(.js) .det{margin-top:19rem}
+html:not(.js) .case .stage{min-height:0;padding:25rem var(--g) 4rem;background-position:center 3rem;background-size:auto 20rem}
+html:not(.js) .find .stage{padding-top:5rem;background-position:center 13rem;background-size:auto 20rem}html:not(.js) .find-b{margin-top:23rem}
+}
+@media (max-width:600px),(orientation:portrait) and (max-width:1100px){html:not(.js) .hero .btn{display:none}html:not(.js) .act1 .stage{padding-bottom:6.5rem;background-size:auto 38svh}html:not(.js) .find .stage{padding-bottom:8rem}}
 @media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important}}
